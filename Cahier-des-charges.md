@@ -1,6 +1,6 @@
 # 1. Introduction
 ## a. Contexte :
-Ce projet s’inscrit dans le cadre de l’introduction à l'intelligence artificielle, un UE d'approfondissement en informatique proposé au sein du semestre 5 de la licence MIASHS à l’UGA. Ce projet vise à familiariser les étudiants à certains enjeux de l’intelligence artificielle embarquée. Ce domaine étant à la frontière entre les mathématiques, l’informatique et les sciences cognitives, il est d’un intérêt particulier pour notre profil universitaire. La finalité de cet UE est la mise en compétition des différents robots dans un concours.
+Ce projet s’inscrit dans le cadre de l’introduction à l'intelligence artificielle, un UE d'approfondissement en informatique proposé au sein du semestre 5 de la licence MIASHS à l’UGA. Ce projet vise à familiariser les étudiants à certains enjeux de l’intelligence artificielle embarquée. Ce domaine étant à la frontière entre les mathématiques, l’informatique et les sciences cognitives, il est d’un intérêt particulier pour notre profil universitaire. La finalité de cet UE est la mise en compétition des robots programmés. 
 
 ## b. Historique : 
  
@@ -16,7 +16,7 @@ Pour cela, le code Java doit lui permettre de mettre en place une ou plusieurs s
 ## c. Les fonctions du produit : 
 # 3. Contraintes
 ## a. Contraintes de délais :
-Les objectifs de notre projet doivent être atteints avant la fin du semestre dans le cadre de l’évaluation de notre UE, mais également compte tenu de la compétition de robots qui aura lieu durant le dernier 
+Les objectifs de notre projet doivent être atteints avant la fin du semestre dans le cadre de l’évaluation de notre UE et de la compétition de robots qui aura lieu durant le dernier 
 cours et que nous souhaitons remporter.
 
 ## b. Contraintes matérielles :
