@@ -12,7 +12,7 @@ Ce document regroupe les tests utilisés afin d'attester du bon fonctionnement d
 * [Espace.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Espace.java) : représentation de l'espace de jeu (composé d'un tableau de zones).
 * [Etat.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Etat.java) : permet d'implémenter les états de Pollux.
 * [Intersections.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Intersections.java) : représentation des intersections des lignes de couleurs sur l'espace de jeu.
-* [Ligne.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Ligne.java) : représentation des lignes (zone)de couleurs sur l'espace de jeu.
+* [Ligne.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Ligne.java) : représentation des lignes (zone) de couleurs sur l'espace de jeu.
 * [TestColor.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/TestColor.java) : classe test de la classe [ColorSensor.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/ColorSensor.java).
 * [ThreadParam.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/ThreadParam.java) : 
 * [ThreadPollux.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/ThreadPollux.java) : 
