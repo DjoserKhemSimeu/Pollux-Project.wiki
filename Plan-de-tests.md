@@ -22,7 +22,27 @@ Ce document regroupe les tests utilisés afin d'attester du bon fonctionnement d
 ## c. Annexes
 mettre liens cdc plan de dev etc...
 
-# 2.Description des tests d’intégration. Pour chaque test :
+# 2.Description des tests d’intégration. Pour chaque test : 
+	public void rotateG(int t) {...}
+	public void rotateR(int t) {...}
+	public  void avance(int t) {...}
+	public  void avance() {...}
+	public void recule() {...}
+	public void lacherPallet() {...}
+	public boolean isMoving() {...}
+	public double getAngle() {...}
+	public void tournerTo(double différence) {...}
+	public void tournerScan(boolean dir) {...}
+	public void stop() {...}
+	public void actionPince() {...}
+	public void addAngle(int deg,boolean dir) {...}
+	public void tourner(boolean dir,double nbQuartT) {...}
+	public void tournerR(boolean dir,int nbQuartT) {...}
+	public void endS() {...}
+	public void startS() {...}
+	public void speed(int s) {...}
+	public void recule(int d) {...}
+		
 ## a. Description du test : Décrire le test de façon externe
 ## b. But du test :Décrire ce que prouve le test
 ## c. Principe de réalisation : Décrire la procédure de test ainsi que les paramètres et
