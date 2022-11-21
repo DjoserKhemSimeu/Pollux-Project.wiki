@@ -26,13 +26,12 @@ ramasser des palets
 # 3. Contraintes
 ## a. Contraintes de délais :
 Les objectifs de notre projet doivent être atteints avant la fin du semestre dans le cadre de l’évaluation de notre UE et de la compétition de robots qui aura lieu durant le dernier cours. De plus, les différents documents attendus sont à rendre tout au long du projet:
-> **Semaine 3** : Cahier des charges
+>* **Semaine 3** : Cahier des charges
 
-***
-> **Semaine 5** : plan de développement/diagrammme d'état
-> **Semaine 10** : plan de tests
-> **Semaine 11** : Code source et documentation interne
-> **Semaine 12** : rapport final
+>* **Semaine 5** : plan de développement/diagrammme d'état
+>* **Semaine 10** : plan de tests
+>* **Semaine 11** : Code source et documentation interne
+>* **Semaine 12** : rapport final
 
 ## b. Contraintes matérielles :
 Notre support est un robot Lego Mindstorms EV3 surnommé Pollux, prêté par le Fablab MASTIC. La brique EV3 reçoit le code et contrôle, les moteurs (roues et pinces) et les capteurs qui y sont branchés.
