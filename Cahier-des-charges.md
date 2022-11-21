@@ -7,8 +7,8 @@ Ce projet s’inscrit dans le cadre de l’introduction à l'intelligence artifi
 # 2. Description de la demande
 ## a. Les objectifs :
 Il faut que le robot remporte un maximum de matchs face aux robots adverses le jour de la compétition. Pour gagner un match, il faut marquer le plus de points possibles en déposant des palets dans le camp adverse. Il y a trois manières de gagner des points :
-- Le premier palet déposé par l’une des deux équipes vaut 5 points,
-- Les palets suivants marqués valent 3 points,
+- Le premier palet déposé par l’une des deux équipes vaut 5 points;
+- Les palets suivants marqués valent 3 points;
 - Les palets contenus entre les pinces d’un robot mais qui ne sont pas déposés avant la fin du match valent 2 points.
 Pour cela, le code Java doit lui permettre de mettre en place une ou plusieurs stratégies, les plus efficaces possible, pour remporter la victoire.
 
