@@ -20,7 +20,9 @@ Ce document regroupe les tests utilisés afin d'attester du bon fonctionnement d
 * [couleursPollux](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/couleursPollux) : fichier comprenant les RGB de chaque couleur captée par Pollux sur l'espace de jeu.
 
 ## c. Annexes
-mettre liens cdc plan de dev etc...
+* [Cahier des charges](https://github.com/DjoserKhemSimeu/Pollux-Project/wiki/Cahier-des-charges)
+* [Diagramme à état](https://github.com/DjoserKhemSimeu/Pollux-Project/wiki/Diagrammes-%C3%A0-%C3%A9tat-de-Pollux)
+* [Code source et documentation interne](https://github.com/DjoserKhemSimeu/Pollux-Project/tree/master/src/polluxPak)
 
 # 2.Description des tests d’intégration. Pour chaque test : 
 - [Actionneurs.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Actionneurs.java) :
@@ -130,8 +132,8 @@ mettre liens cdc plan de dev etc...
 - [couleursPollux](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/couleursPollux) : 
 		
 ## a. Description du test : Décrire le test de façon externe
-## b. But du test :Décrire ce que prouve le test
-## c. Principe de réalisation : Décrire la procédure de test ainsi que les paramètres et
+## b. But du test : Décrire ce que prouve le test
+## c. Principe de réalisation : Décrire la procédure de test ainsi que les paramètres
 # 3. Description des tests unitaires : Pour chaque module/classe :
 ## a. Mise en œuvre
 ## b. Pour chaque jeu d’essai : Données d’entrées, résultats attendues, critère d’évaluation
