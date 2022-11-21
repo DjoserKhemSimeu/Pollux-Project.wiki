@@ -44,8 +44,7 @@ Ce projet nécessite la mobilisation de nos connaissances dans le langage JAVA, 
 ## a. Planification : 
 ![pollux échéancier](https://user-images.githubusercontent.com/74156481/201664594-8060b13c-e63d-4006-b17a-a251dfb2eb8f.jpg)
 ## b. Ressources : 
-![ressources pollux](https://user-images.githubusercontent.com/74156481/201666245-0f459ca6-7ac1-4d7d-bfa1-0cd4761e4465.jpg)
-<img width="262" alt="ressources 2" src="https://user-images.githubusercontent.com/74156481/203081515-6ed2e29d-5672-4cb3-a123-74583803a292.png">
+![ressource 3](https://user-images.githubusercontent.com/74156481/203085380-9701fc11-a184-4fd4-9b99-07e2bb7e3f89.jpg)
 
 
 ## c. Organisation : 
