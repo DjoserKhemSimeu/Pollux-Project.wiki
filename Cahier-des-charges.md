@@ -13,6 +13,14 @@ Il faut que le robot remporte un maximum de matchs face aux robots adverses le j
 Pour cela, le code Java doit lui permettre de mettre en place une ou plusieurs stratégies, les plus efficaces possible, pour remporter la victoire.
 
 ## b. Produit du projet : 
+Dans le cadre de notre projet, plusieurs livrables sont attendus en plus du code source permettant à notre robot Pollux de participer à la compétition. Les différents livrables sont les suivants
+> > Le cahier des charges;
+> > Le plan de développement;
+> > Le plan de tests;
+> > La documentation interne du code + code source;
+> > Le rapport de projet.
+[source.](https://lig-membres.imag.fr/PPerso/membres/pellier/doku.php?id=teaching:ia:project_lego)
+
 ## c. Les fonctions du produit : 
 # 3. Contraintes
 ## a. Contraintes de délais :
