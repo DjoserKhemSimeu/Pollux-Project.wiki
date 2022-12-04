@@ -19,6 +19,11 @@ Le jour de la compétition notre robot était capable de scanner le terrain de j
 En conclusion, notre robot n'a pas été très efficace à cause de problème d'organisation du code et de problèmes techniques qui sont survenus pendant toute la durée du projet ( notamment le port USB pour la wifi qui a cessé de fonctionner pendant une semaine). Cela nous a permis d'apprendre ce qu'est la robotique et les contraintes techniques qui s'y associent. Nous avons aussi perçu la difficulté de programmer et concevoir un automate fonctionnel. 
 
 Bibliographie : 
+S. Russell and P. Norvig, “[Artificial Intelligence: A Modern Approach](https://lig-membres.imag.fr/PPerso/membres/pellier/lib/exe/fetch.php?media=teaching:ia:ai_book.pdf)”, Prentice Hall, 2002
+J-G. Ganascia, L’intelligence artificielle. Flammarion, 1993.
+I. Bratko, Programmation en Prolog pour l’intelligence artificielle, 2001
+J. Alliot et T. Schiex, Intelligence Artificielle et Informatique Théorique, Cépaduès Editions, 1993.
+N. Nilsson, Artificial Intelligence: A New Synthesis, Morgan Kaufmann, 1998.
  
 
 
