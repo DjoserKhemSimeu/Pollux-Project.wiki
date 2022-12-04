@@ -16,6 +16,11 @@ III) Le scan
 
 Le jour de la compétition notre robot était capable de scanner le terrain de jeu et de s'orienter dans une direction. Cependant, il semblait détecter des palets fantômes. 
 
+En conclusion, notre robot n'a pas été très efficace à cause de problème d'organisation du code et de problèmes techniques qui sont survenus pendant toute la durée du projet ( notamment le port USB pour la wifi qui a cessé de fonctionner pendant une semaine). Cela nous a permis d'apprendre ce qu'est la robotique et les contraintes techniques qui s'y associent. Nous avons aussi perçu la difficulté de programmer et concevoir un automate fonctionnel. 
+
+Bibliographie : 
+ 
+
 
 
 
