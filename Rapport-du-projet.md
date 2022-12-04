@@ -1,6 +1,8 @@
 Ce rapport a pour objectif de compléter le travail effectué en amont, en revenant sur ce qui n'a pas fonctionné. 
 
-Le jour de la compétition notre robot n'a pas été efficient. Notre objectif dans ce rapport est d'analyser pour quelles raisons. 
+Le jour de la compétition notre robot n'a pas été efficient. Lors des entrainements, il parvenait à rapporter 2 palets en moyenne tandis que lors de la compétition il n'en ramenait qu'un seul en moyenne. 
+
+Notre objectif dans ce rapport est d'analyser pour quelles raisons notre robot n'a pas été efficace. 
 
 I) Les roues 
 
@@ -9,6 +11,10 @@ Nous nous sommes rendus compte le jour de la compétition que notre robot ne rou
 II) Le diagramme d'état
 
 Le jour de la compétition, nous avons constaté que le robot ne respectait pas forcément les états du diagramme. Ce, à cause de l'organisation du code et de problèmes techniques de dernière minute. 
+
+III) Le scan 
+
+Le jour de la compétition notre robot était capable de scanner le terrain de jeu et de s'orienter dans une direction. Cependant, il semblait détecter des palets fantômes. 
 
 
 
