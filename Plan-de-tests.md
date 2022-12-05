@@ -1,5 +1,5 @@
 # 1. Présentation de tests
-Ce document regroupe les tests utilisés afin d'attester du bon fonctionnement des différentes classes et méthodes de notre programme, ainsi que son efficacité dans le cadre de sa participation à la compétition.
+Ce document vise à décortiquer les tests effectués dans le contexte du projet Intelligence Artificiel. Ces tests ont pu être effectués lors des séances de cours ou lors de nos moments disponibles durant lesquels nous avons fait des tests. Ces tests nous permettent de vérifier divers dimensions du projet, les tests unitaires permettent de vérifier le bon fonctionnement des modules indépendants du projet; les tests d’intégration permettent de vérifier le bon fonctionnement du système embarqué lors de l’utilisation de de différents modules indépendants simultanément; les tests fonctionnels nous permettent de vérifier que le système embarqué (structure de pollux + code) répondent bien aux exigences fixées au sein du cahier des charges. 
 ## a. Attentes
 
 ## b. Liste des classes à tester
