@@ -4,7 +4,7 @@ Le jour de la compétition notre robot n'a pas été efficient. Lors des entrain
 
 Notre objectif dans ce rapport est d'analyser pour quelles raisons notre robot n'a pas été efficace. 
 
-La majorité des tests ont été effectués durant les moments disponibles en séance de TP au FabLab. De plus, d'autres test ont été fait sur le temps disponible, soit chez nous ou au FabLab durant les heures d'ouverture. Le diagramme d'états 
+La majorité des tests ont été effectués durant les moments disponibles en séance de TP au FabLab. De plus, d'autres test ont été fait sur le temps disponible, soit chez nous ou au FabLab durant les heures d'ouverture. Le diagramme d'états a été construit ensemble durant les heures de cours et a contribué à la construction de la classe ThreadPollux. 
 
 
 
@@ -18,7 +18,7 @@ Nous avons commencé la construction du code par l'implémentation des classes c
 # Difficultés rencontrées
 I) Les roues 
 
-Nous nous sommes rendus compte le jour de la compétition que notre robot ne roulait pas droit. Cela a nettement compromis sa capacité à se diriger sur le terrain de jeu. Nous pensions d'abord que c'était un problème de vitesse. Nous pensions que la roue droite et la roue gauche n'étaient pas synchronisé correctement. Nous n'avions pas le temps de tout remodifier avant la compétition donc nous n'avons rien modifié par manque de temps. A posteriori, nous avons testé notre hypothèse en modifiant la vitesse. Elle s'est avérée fausse. Le problème est de nature mécanique, les roues n'étaient pas correctement reliées au chassis, ce qui a pour conséquence une marche avant pas droite de la part de Pollux.
+Nous nous sommes rendus compte le jour de la compétition que notre robot ne roulait pas droit. Cela a nettement compromis sa capacité à se diriger sur le terrain de jeu. Nous pensions d'abord que c'était un problème de vitesse. Nous pensions que la roue droite et la roue gauche n'étaient pas synchronisé correctement. A posteriori, nous avons testé notre hypothèse en modifiant la vitesse. Elle s'est avérée fausse. Le problème est de nature mécanique, les roues n'étaient pas correctement reliées au chassis, ce qui a pour conséquence une marche qui n'est plus droite de la part de Pollux. Une méthode pour rectifier la trajectoire de Pollux aurait pu être 
 
 II) Le diagramme d'état
 
