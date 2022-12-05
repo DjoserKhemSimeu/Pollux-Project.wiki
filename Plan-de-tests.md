@@ -134,7 +134,7 @@ Nous avons tester la classe Capteurs, chaque capteurs a été testé indépendam
 - le TouchSensor: Un attribut EV3TouchSensor est défini dans la classe Capteurs, son initialisation se fait dans le constructeur de cette classe. Une méthode getTouch retourne un booléen qui indique si le capteur est activé. Nous avons tester cette méthode via la console qui nous affichait si le "true" si le capteur été touché ou "false" sinon.
 - l'UltrasonicSensor: Un attribut EV3UltrasonicSensor est défini dans la classe Capteurs, son initialisation se fait dans le constructeur  de cette classe. Une methode getDistance retourne un double représentant la distance perçue. Nous avons testé cette méthode en affichant sur la console la distance captée et vérifiée si ces information était cohérente .
 ## Test des méthodes de la classe Actionneurs
-- avance(), recule() & stop(): Nous avons testé les méthodes avance, recule et stop en vérifiant le comportement du robot après l’appelle de ces méthodes
+- avance(), recule(),actionPince() & stop(): Nous avons testé les méthodes avance, recule et stop en vérifiant le comportement du robot après l’appelle de ces méthodes
 
 - l'ensemble des méthodes de rotation: Les attributs de classes QuartT et DQuartT représente l'angle de rotation des roues nécessaire à obtenir un angle de 90° en avant et en arrière. Il a fallu testé par tâtonnement pour obtenir les valeurs adéquate sur l'ensemble des méthode de rotation
 
@@ -142,7 +142,15 @@ Nous avons tester la classe Capteurs, chaque capteurs a été testé indépendam
 La classe Agent représente la coordination des classe Capteurs, Actionneurs et Espace.
 ## Test de la classe Agent
 ### Classe Espace:
-La classe espace définie les différentes zones du terrain, le terrain est représenter sous forme d'un tableau de Zone et d'un tableau de booleen ou une valeur est égale a true et les autre false, cette valeurs corespond à la Zone sur laquelle pollux se trouve. Nous avons dans un premier temps testé la mise a jour de la position de pollux sur un tableau de case 3x3 (ne pérennant pas en compte les lignes noires). Les test nos renvoyait des information cohérente. Mais lorsque l'on a implémenter la classe Ligne parmi le tableau de zones que l'on a agrandit en 5x5 les résultats n'était plus bon ce qui nous a fait renoncé à l'implémentation de la classe espace dans la classe Agents.
+La classe espace définie les différentes zones du terrain, le terrain est représenter sous forme d'un tableau de Zone et d'un tableau de booleen où une valeur est égale a true et les autre false, cette valeurs corespond à la Zone sur laquelle pollux se trouve. Nous avons dans un premier temps testé la mise a jour de la position de pollux sur un tableau de case 3x3 (ne pérennant pas en compte les lignes noires). Les test nous renvoyait des information cohérente. Mais lorsque l'on a implémenter la classe Ligne parmi le tableau de zones que l'on a agrandit en 5x5 les résultats n'était plus bon ce qui nous a fait renoncé à l'implémentation de la classe espace dans la classe Agents.
+### Méthodes de classe
+- detectionPallet(): La méthode detectionPallet permet à pollux lorsqu'il avance de détecter si il a un palet en face de lui ou non. Nous avons tester cette méthode dans plusieurs situation, avec un palet sans palet et face à un mur. les résultats observés étaient fiable.
+- eviteRobot() : La methode eviteRobot() permet a pollux d'eviter un robot par la droite. Nous avons tester cette methode dans plusieurs condition: avec un obstacle en mouvement qui arrive en face, avec un obstacle en mouvement qui arrive par un coté. les résultats observé était plutôt aléatoire. 
+- scan(int i) : la methode scan fait effectuer a pollux scan de i*90° et repérer les discontinuité (palets) pour ensuite aller attraper la plus proche. Nous avons tester cette methode dans plusieurs conditions : avec un palet, avec plusieurs palets, sans palets. Les résultats observés ont été variable : avec un palet à moins de 1 mètre les résultats étaient majoritairement corrects, mais dans les autres situations les résultats n'était pas satisfaisants.
+# 5.Description des Test fonctionnel
+Nous avons produit des simulation grace à la methode run de la classe ThreadPollux qui définis la strategie utiliser par pollux pour ramasser un nombre maximum de palets. Les différentes simulation que l'ont a effectuer nous produisait des resultat trés variables du a la non reproductibilité des resultat correct du scan.
+ 
+
 
 
 
