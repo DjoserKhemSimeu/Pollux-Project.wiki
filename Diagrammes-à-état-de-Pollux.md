@@ -23,3 +23,4 @@
 ### Secours1 vise à utiliser une stratégie de repli si le robot ne trouve plus de palets, cherche les palets en suivant les lignes.
 ### FinParcours = plus de palets sur le terrain 
 ### Secours2 vise à utiliser la caméra infrarouge en tant que dernier repli pour rechercher les palets, cette méthode n'étant pas fonctionnelle, elle ### n'a pas été utilisée
+## 
