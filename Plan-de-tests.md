@@ -81,9 +81,7 @@ Ce document vise à décortiquer les tests effectués dans le contexte du projet
 	public String getBord(int cote) {...};
 	public int getNum() {...};
 
-- [ColorSensor.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/ColorSensor.java) :
-    public boolean onPath() {...};
-    public static double scalaire(float[] v1, float[] v2) {...};
+
 
 - [Competition.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Competition.java) : 
 
@@ -101,10 +99,7 @@ Ce document vise à décortiquer les tests effectués dans le contexte du projet
 	public int getNum() {...};
 	public String toString() {...};
 
-- [Intersections.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Intersections.java) : *
-	public boolean getHoriOnVert() {...};
-	public String getBord(int idx) {...};
-	public int getNum() {...};
+
 
 - [Ligne.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Ligne.java) : 
 	public String getBord(int idx) {...};
@@ -118,8 +113,7 @@ Ce document vise à décortiquer les tests effectués dans le contexte du projet
 	public String getColor() {...};
 	public static double scalaire(float[] v1, float[] v2) {...};
 
-- [ThreadParam.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/ThreadParam.java) :
-	public void run() {...};
+
 
 - [ThreadPollux.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/ThreadPollux.java) : 
 	public void run() {...}; 
@@ -132,7 +126,7 @@ Ce document vise à décortiquer les tests effectués dans le contexte du projet
 - [couleursPollux](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/couleursPollux) : 
 		
 
-# 3. Description des tests unitaires : Pour chaque module/classe :
+# 3. Description des tests unitaires :
 
 ## Test des méthodes de la classe Capteurs
 Nous avons tester la classe Capteurs, chaque capteurs a été testé indépendamment: 
@@ -143,4 +137,13 @@ Nous avons tester la classe Capteurs, chaque capteurs a été testé indépendam
 - avance(), recule() & stop(): Nous avons testé les méthodes avance, recule et stop en vérifiant le comportement du robot après l’appelle de ces méthodes
 
 - l'ensemble des méthodes de rotation: Les attributs de classes QuartT et DQuartT représente l'angle de rotation des roues nécessaire à obtenir un angle de 90° en avant et en arrière. Il a fallu testé par tâtonnement pour obtenir les valeurs adéquate sur l'ensemble des méthode de rotation
+
+#4. Description des Test d'intégration
+La classe Agent représente la coordination des classe Capteurs, Actionneurs et Espace.
+##Test de la classe Agent
+###Classe Espace:
+La classe espace définie les différentes zones du terrain, le terrain est représenter sous forme d'un tableau de Zone et d'un tableau de booleen ou une valeur est égale a true et les autre false, cette valeurs corespond à la Zone sur laquelle pollux se trouve. Nous avons dans un premier temps testé la mise a jour de la position de pollux sur un tableau de case 3x3 (ne pérennant pas en compte les lignes noires). Les test nos renvoyait des information cohérente. Mais lorsque l'on a implémenter la classe Ligne parmi le tableau de zones que l'on a agrandit en 5x5 les résultats n'était plus bon ce qui nous a fait renoncé à l'implémentation de la classe espace dans la classe Agents.
+
+
+
 
