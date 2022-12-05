@@ -1,9 +1,6 @@
 Ce rapport a pour objectif de compléter le travail effectué en amont, en revenant sur ce qui n'a pas fonctionné. 
-
 Le jour de la compétition notre robot n'a pas été efficient. Lors des entrainements, il parvenait à rapporter 2 palets en moyenne tandis que lors de la compétition il n'en ramenait qu'un seul en moyenne. 
-
 Notre objectif dans ce rapport est d'analyser pour quelles raisons notre robot n'a pas été efficace. 
-
 La majorité des tests ont été effectués durant les moments disponibles en séance de TP au FabLab. De plus, d'autres test ont été fait sur le temps disponible, soit chez nous ou au FabLab durant les heures d'ouverture. Le diagramme d'états a été construit ensemble durant les heures de cours et a contribué à la construction de la classe ThreadPollux. 
 
 
