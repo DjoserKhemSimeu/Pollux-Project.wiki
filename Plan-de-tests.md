@@ -7,17 +7,17 @@ Ce document regroupe les tests utilisés afin d'attester du bon fonctionnement d
 * [Agents.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Agents.java) : structurer les ressources de Pollux.
 * [Capteurs.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Capteurs.java) : concerne les capteurs de Pollux.
 * [Case.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Case.java) : représentation d'une case (zone) de l'espace de jeu.
-* [ColorSensor.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/ColorSensor.java) : classe 
-* [Competition.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Competition.java) : élaboration de la stratégie de jeu.
+
+* [Competition.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Competition.java) : appel a la methode run de la classe ThreadPollux
 * [Espace.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Espace.java) : représentation de l'espace de jeu (composé d'un tableau de zones). 
 * [Etat.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Etat.java) : permet d'implémenter les états de Pollux.
-* [Intersections.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Intersections.java) : représentation des intersections des lignes de couleurs sur l'espace de jeu.
+
 * [Ligne.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Ligne.java) : représentation des lignes (zone) de couleurs sur l'espace de jeu.
-* [TestColor.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/TestColor.java) : classe test de la classe [ColorSensor.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/ColorSensor.java).
-* [ThreadParam.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/ThreadParam.java) : 
-* [ThreadPollux.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/ThreadPollux.java) : 
+* [TestColor.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/TestColor.java) : classe qui permet l'étalonnage des couleurs.
+
+* [ThreadPollux.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/ThreadPollux.java) : classe qui contient la le switch definissant les action de pollux
 * [Zones.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Zones.java) : super-classe abstraite de Case et Ligne.
-* [couleursPollux](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/couleursPollux) : fichier comprenant les RGB de chaque couleur captée par Pollux sur l'espace de jeu.
+* [couleursPollux](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/couleursPollux) : fichier comprenant les codes RGB de chaque couleur captée par Pollux sur l'espace de jeu.
 
 ## c. Annexes
 * [Cahier des charges](https://github.com/DjoserKhemSimeu/Pollux-Project/wiki/Cahier-des-charges)
