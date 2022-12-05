@@ -30,11 +30,11 @@ Les objectifs de notre projet doivent être atteints avant la fin du semestre da
 >* **Semaine 5** : plan de développement/ [Diagramme à état](https://github.com/DjoserKhemSimeu/Pollux-Project/wiki/Diagrammes-%C3%A0-%C3%A9tat-de-Pollux)
 >* **Semaine 10** : [Plan de tests](https://github.com/DjoserKhemSimeu/Pollux-Project/wiki/Plan-de-tests)
 >* **Semaine 11** : [Code source et documentation interne](https://github.com/DjoserKhemSimeu/Pollux-Project/tree/master/src/polluxPak)
->* **Semaine 12** : rapport final (lien à venir)
+>* **Semaine 12** : rapport final (voir wiki du GitHub)
 
 ## b. Contraintes matérielles :
 Notre support est un robot Lego Mindstorms EV3 surnommé Pollux, prêté par le Fablab MASTIC. La brique EV3 reçoit le code et contrôle, les moteurs (roues et pinces) et les capteurs qui y sont branchés.
-Il est accompagné de son chargeur ainsi que d’un palet, identique à ceux utilisés pour la compétition. Nous avons la possibilité de le ramener chez nous ou de le laisser au labo. Nous avons également à disposition le terrain de jeu où se déroulera la compétition.
+Il est accompagné de son chargeur ainsi que d’un palet, identiques à ceux utilisés pour la compétition. Nous avons la possibilité de le ramener chez nous ou de le laisser au labo. Nous avons également à disposition le terrain de jeu où se déroulera la compétition.
 
 Dans le cadre du projet, nous avons programmé sur le logiciel de programmation JAVA Eclipse, avec la machine virtuelle LEJOS EV3 afin de programmer le robot. Il est nécessaire d’avoir un bon réseau internet sur lequel nous connectons simultanément le robot et l’ordinateur.
 
