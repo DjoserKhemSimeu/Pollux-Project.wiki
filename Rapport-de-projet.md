@@ -4,6 +4,12 @@ Le jour de la compétition notre robot n'a pas été efficient. Lors des entrain
 
 Notre objectif dans ce rapport est d'analyser pour quelles raisons notre robot n'a pas été efficace. 
 
+# Construction du programme
+Nous avons commencé la construction du code par l'implémentation des classes capteurs, actionneurs et agents. La classe Capteurs permet l'instanciation des capteurs et implémente les méthodes nous permettant d'obtenir les informations que Pollux capte de son environnement. La classe actionneurs permet d'instancier les différents actionneurs que le système embarqué possède et d'implémenter les schémas d'actions utiles au bon déplacement de Pollux dans son environnement. Finalement, la classe Agents intègre ensemble la classe Capteurs et Actionneurs dans le but d'implémenter des schémas d'actions de Pollux en fonction des informations perçues par ses capteurs.
+
+
+
+
 # Difficultés rencontrées
 I) Les roues 
 
