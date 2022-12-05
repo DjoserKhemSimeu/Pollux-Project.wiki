@@ -1,6 +1,6 @@
 # 1. Introduction
 ## a. Contexte :
-Ce projet s’inscrit dans le cadre de l’introduction à l'intelligence artificielle, un UE d'approfondissement en informatique proposé au sein du semestre 5 de la licence MIASHS à l’UGA. Ce projet vise à familiariser les étudiants à certains enjeux de l’intelligence artificielle embarquée. Ce domaine étant à la frontière entre les mathématiques, l’informatique et les sciences cognitives, il est d’un intérêt particulier pour notre profil universitaire. La finalité de cet UE est la mise en compétition des robots programmés. 
+Ce projet s’inscrit dans le cadre de l’introduction à l'intelligence artificielle, une UE d'approfondissement en informatique proposé au sein du semestre 5 de la licence MIASHS à l’UGA. Ce projet vise à familiariser les étudiants à certains enjeux de l’intelligence artificielle embarquée. Ce domaine étant à la frontière entre les mathématiques, l’informatique et les sciences cognitives, il est d’un intérêt particulier pour notre profil universitaire. La finalité de cet UE est la mise en compétition des robots programmés. 
 
 ## b. Historique : 
  
