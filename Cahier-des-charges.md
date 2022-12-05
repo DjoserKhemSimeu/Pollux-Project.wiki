@@ -40,10 +40,9 @@ Dans le cadre du projet, nous avons programmé sur le logiciel de programmation 
 
 ## c. Autres contraintes : 
 Ce projet nécessite la mobilisation de nos connaissances dans le langage JAVA, mais également des recherches sur l’utilisation de la machine virtuelle LEJOS. L’utilisation de la plateforme GitHub est nécessaire et obligatoire pour ce projet, elle permet de stocker et de partager du code. Le code est disponible et modifiable via GitHub. Chaque membre du groupe peut créer une issue ou en commenter une pour aider à la résolution des problèmes rencontrés. Il est aussi possible de partager les documents du projet via la page Wiki! 
-# 4. Déroulement du projet
-## a. Planification : 
-![pollux échéancier](https://user-images.githubusercontent.com/74156481/201664594-8060b13c-e63d-4006-b17a-a251dfb2eb8f.jpg)
-## b. Ressources : 
+# 4. Ressources
+
+
 ![ressource 3](https://user-images.githubusercontent.com/74156481/203085380-9701fc11-a184-4fd4-9b99-07e2bb7e3f89.jpg)
 
 
