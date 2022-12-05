@@ -138,10 +138,10 @@ Nous avons tester la classe Capteurs, chaque capteurs a été testé indépendam
 
 - l'ensemble des méthodes de rotation: Les attributs de classes QuartT et DQuartT représente l'angle de rotation des roues nécessaire à obtenir un angle de 90° en avant et en arrière. Il a fallu testé par tâtonnement pour obtenir les valeurs adéquate sur l'ensemble des méthode de rotation
 
-#4. Description des Test d'intégration
+# 4. Description des Test d'intégration
 La classe Agent représente la coordination des classe Capteurs, Actionneurs et Espace.
-##Test de la classe Agent
-###Classe Espace:
+## Test de la classe Agent
+### Classe Espace:
 La classe espace définie les différentes zones du terrain, le terrain est représenter sous forme d'un tableau de Zone et d'un tableau de booleen ou une valeur est égale a true et les autre false, cette valeurs corespond à la Zone sur laquelle pollux se trouve. Nous avons dans un premier temps testé la mise a jour de la position de pollux sur un tableau de case 3x3 (ne pérennant pas en compte les lignes noires). Les test nos renvoyait des information cohérente. Mais lorsque l'on a implémenter la classe Ligne parmi le tableau de zones que l'on a agrandit en 5x5 les résultats n'était plus bon ce qui nous a fait renoncé à l'implémentation de la classe espace dans la classe Agents.
 
 
