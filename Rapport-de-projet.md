@@ -7,7 +7,7 @@ La majorité des tests ont été effectués durant les moments disponibles en s�
 
 
 # Construction du programme
-Nous avons commencé la construction du code par l'implémentation des classes capteurs, actionneurs et agents. La classe Capteurs permet l'instanciation des capteurs et implémente les méthodes nous permettant d'obtenir les informations que Pollux capte de son environnement. La classe actionneurs permet d'instancier les différents actionneurs que le système embarqué possède et d'implémenter les schémas d'actions utiles au bon déplacement de Pollux dans son environnement. Finalement, la classe Agents intègre ensemble la classe Capteurs et Actionneurs dans le but d'implémenter des schémas d'actions de Pollux en fonction des informations perçues par ses capteurs.
+Nous avons commencé la construction du code par l'implémentation des classes capteurs, actionneurs et agents. La classe Capteurs permet l'instanciation des capteurs et implémente les méthodes nous permettant d'obtenir les informations que Pollux capte de son environnement. La classe Actionneurs permet d'instancier les différents actionneurs que le système embarqué possède et d'implémenter les schémas d'actions utiles au bon déplacement de Pollux dans son environnement. Finalement, la classe Agents intègre ensemble la classe Capteurs et Actionneurs dans le but d'implémenter des schémas d'actions de Pollux en fonction des informations perçues par ses capteurs.
 
 
 
