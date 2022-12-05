@@ -47,4 +47,3 @@ Ce projet nécessite la mobilisation de nos connaissances dans le langage JAVA, 
 ![ressource 3](https://user-images.githubusercontent.com/74156481/203085380-9701fc11-a184-4fd4-9b99-07e2bb7e3f89.jpg)
 
 
-## c. Organisation : 
