@@ -24,7 +24,7 @@ Ce document vise à décortiquer les tests effectués dans le contexte du projet
 * [Diagramme à état](https://github.com/DjoserKhemSimeu/Pollux-Project/wiki/Diagrammes-%C3%A0-%C3%A9tat-de-Pollux)
 * [Code source et documentation interne](https://github.com/DjoserKhemSimeu/Pollux-Project/tree/master/src/polluxPak)
 
-# 2.Description des tests d’intégration. Pour chaque test : 
+# 2.Listes des methodes a testé pour chaque classes
 - [Actionneurs.java](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/Actionneurs.java) :
 	public void rotateG(int t) {...};
 	public void rotateR(int t) {...};
@@ -131,9 +131,16 @@ Ce document vise à décortiquer les tests effectués dans le contexte du projet
 
 - [couleursPollux](https://github.com/DjoserKhemSimeu/Pollux-Project/blob/master/src/polluxPak/couleursPollux) : 
 		
-## a. Description du test : Décrire le test de façon externe
-## b. But du test : Décrire ce que prouve le test
-## c. Principe de réalisation : Décrire la procédure de test ainsi que les paramètres
+
 # 3. Description des tests unitaires : Pour chaque module/classe :
-## a. Mise en œuvre
-## b. Pour chaque jeu d’essai : Données d’entrées, résultats attendues, critère d’évaluation
+
+## Test des méthodes de la classe Capteurs
+Nous avons tester la classe Capteurs, chaque capteurs a été testé indépendamment: 
+- le ColorSensor: la classe TestColor a pris en charge l’initialisation du ColorSensor, un objet TestColor a été définie comme attribut de la classe. La méthode getColor retourne une String représentant la couleur perçue par le capteur. Nous avons tester cette méthode en affichant la couleur capté sur la console pour vérifier qu'elle correspondait à la couleur présenter.
+- le TouchSensor: Un attribut EV3TouchSensor est défini dans la classe Capteurs, son initialisation se fait dans le constructeur de cette classe. Une méthode getTouch retourne un booléen qui indique si le capteur est activé. Nous avons tester cette méthode via la console qui nous affichait si le "true" si le capteur été touché ou "false" sinon.
+- l'UltrasonicSensor: Un attribut EV3UltrasonicSensor est défini dans la classe Capteurs, son initialisation se fait dans le constructeur  de cette classe. Une methode getDistance retourne un double représentant la distance perçue. Nous avons testé cette méthode en affichant sur la console la distance captée et vérifiée si ces information était cohérente .
+## Test des méthodes de la classe Actionneurs
+- avance(), recule() & stop(): Nous avons testé les méthodes avance, recule et stop en vérifiant le comportement du robot après l’appelle de ces méthodes
+
+- l'ensemble des méthodes de rotation: Les attributs de classes QuartT et DQuartT représente l'angle de rotation des roues nécessaire à obtenir un angle de 90° en avant et en arrière. Il a fallu testé par tâtonnement pour obtenir les valeurs adéquate sur l'ensemble des méthode de rotation
+
