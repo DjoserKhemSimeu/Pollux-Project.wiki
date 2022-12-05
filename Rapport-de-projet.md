@@ -32,7 +32,6 @@ IV) CamIR
 Une classe CamIR a été implémenté dans le but de fournir à Pollux la perception qui la caméra infrarouge offre du plateau de jeu. Nous avons réussi à extraire les différentes positions des éléments sur la table dans l'ordre des abscisses croissant. Cependant, différencier les palets des robots n'a pas été fait correctement et la classe n'a pas pu être utilisé finalement. 
 
 
-
 Bibliographie : 
 S. Russell and P. Norvig, “[Artificial Intelligence: A Modern Approach](https://lig-membres.imag.fr/PPerso/membres/pellier/lib/exe/fetch.php?media=teaching:ia:ai_book.pdf)”, Prentice Hall, 2002
 
