@@ -17,3 +17,8 @@
 # Deuxième diagramme à états
 
 ![image](https://user-images.githubusercontent.com/112876945/205754259-e99e9b14-7a44-42c9-a735-6f4dd575e8a9.png)
+
+### paletA = palet Attrapé
+### 0palet = pas de palet trouvé
+### Secours 1 vise à utiliser une stratégie de repli si le robot ne trouve plus de palets, cherche les palets en suivant les lignes.
+### Secours 2 vise à utiliser la caméra infrarouge en tant que dernier repli pour rechercher les palets, cette méthode n'étant pas fonctionnelle, elle ### n'a pas été utilisée
