@@ -10,3 +10,4 @@
 ###  OP = l'objet trouvé est bien un palet 
 ###  C = palet chopé par Pollux 
 ###  B = BUT  
+![image](https://user-images.githubusercontent.com/112876945/205753975-a3512daf-9846-48eb-8e19-fd8d2ce49a48.png)
