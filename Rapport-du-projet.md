@@ -4,15 +4,16 @@ Le jour de la compétition notre robot n'a pas été efficient. Lors des entrain
 
 Notre objectif dans ce rapport est d'analyser pour quelles raisons notre robot n'a pas été efficace. 
 
-I) Les roues 
+# Problèmes rencontrés
+#I) Les roues 
 
 Nous nous sommes rendus compte le jour de la compétition que notre robot ne roulait pas droit. Cela a nettement compromis sa capacité à se diriger sur le terrain de jeu. Nous pensions d'abord que c'était un problème de vitesse. Nous pensions que la roue droite et la roue gauche n'étaient pas synchronisé correctement. Nous n'avions pas le temps de tout remodifier avant la compétition donc nous n'avons rien modifié par manque de temps. A posteriori, nous avons testé notre hypothèse en modifiant la vitesse. Elle s'est avérée fausse. Le problème est de nature mécanique, les roues n'étaient pas correctement reliées au chassis, ce qui a pour conséquence une marche avant pas droite de la part de Pollux.
 
-II) Le diagramme d'état
+#II) Le diagramme d'état
 
-Le jour de la compétition, nous avons constaté que le robot ne respectait pas forcément les états du diagramme. Ce, à cause de l'organisation du code et de problèmes techniques de dernière minute. Le diagramme d'état a permis de construire le switch/case avec lequel Pollux fonctionne.
+Le diagramme d'état a permis de construire le switch/case avec lequel Pollux fonctionne, il n'a pas été respecté à la lettre car certaines classes et méthodes n'etant pas fonctionnelles, leur utilisation n'était pas possible.
 
-III) Le scan 
+#III) Le scan 
 
 Le jour de la compétition notre robot était capable de scanner le terrain de jeu et de s'orienter dans une direction. Cependant, il semblait détecter des palets fantômes. 
 
